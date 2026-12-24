@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Certificates | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>MY CERTIFICATES</h1>
+    <p>A curated collection of my achievements, certifications and awards.</p>
+  </header>
+
+  <div class="container">
+    <div class="controls">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="search" placeholder="Search certificates...">
+      </div>
+      <div class="filters" id="filters"></div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-info">
+        <div>
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-meta"></p>
+        </div>
+        <div class="lightbox-actions">
+          <button class="download-btn" id="download-btn" aria-label="Download">
+            ⬇ Download
+          </button>
+          <button class="close-btn" id="close-btn" aria-label="Close">&times;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Theme Toggle Button (corner mein) -->
+  <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+    <span class="icon-sun">☀️</span>
+    <span class="icon-moon">🌙</span>
+  </button>
+
+  <footer>
+    © <span id="year"></span> — Siyaram Ahirwar Certificate Portfolio
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
